@@ -1,16 +1,45 @@
 ## Hi there 👋
+# Temirlan Iskakov
 
-<!--
-**magatsukama/magatsukama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Almaty, Kazakhstan  
+📧 [temirlaniskak06@gmail.com](mailto:temirlaniskak06@gmail.com)  
+📱 +7 (707) 616-14-27  
+💬 Telegram: [@gasuke0](https://t.me/gasuke0)  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👤 Profile  
+Copywriter / Web Developer with experience in data migration, text editing, and working with graphic files. Skilled in programming, databases, and automation.  
+
+---
+
+## 💼 Experience  
+**2023–2024** — *Zerone Technology*  
+- Data migration and transfer  
+- Text preparation and editing  
+- Work with graphic files  
+
+---
+
+## 🎓 Education  
+**2022–2026** — Innovative Technical College  
+- Faculty: Information Systems Engineering  
+- 4th year student  
+
+---
+
+## 🛠 Skills  
+- **Programming Languages:** Python, C++, Java  
+- **Web Development:** HTML, CSS  
+- **Databases:** MySQL, PostgreSQL, MariaDB  
+- **Tools & Technologies:** Git, Linux, Docker, Arduino  
+- **Automation & Data Analysis:** SQL scripts, API integration, Telegram bots  
+- **Languages:** English (A2–B1), Russian, Kazakh  
+
+---
+
+## 🌐 Socials  
+- [GitHub](https://github.com/magatsukama)  
+- [Telegram](https://t.me/gasuke0)  
+- [Email](mailto:temirlaniskak06@gmail.com)  
+
